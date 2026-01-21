@@ -1,0 +1,104 @@
+{
+  "allComponents": {
+    "title": "All Components",
+    "placeholder": "Component preview coming soon...",
+    "sections": {
+      "colors": "Colors",
+      "gradients": "Gradients",
+      "typography1": "Typography 1",
+      "typography2": "Typography 2",
+      "effectStyles": "Effect Styles",
+      "buttons": "Buttons",
+      "labelsAndTags": "Labels & Tags",
+      "breadcrumbs": "Breadcrumbs",
+      "paginationAndSteppers": "Pagination & Steppers",
+      "sliders": "Sliders",
+      "datePicker": "Date Picker",
+      "progressIndicator": "Progress Indicator",
+      "radioGroup": "Radio Group",
+      "alerts": "Alerts",
+      "inputFields": "Input Fields",
+      "checkboxes": "Checkboxes",
+      "toggles": "Toggles",
+      "accordions": "Accordions",
+      "tooltips": "Tooltips",
+      "tabs": "Tabs",
+      "dropdowns": "Dropdowns",
+      "freezeBlock": "Freeze Block",
+      "standardTable": "Standard Table"
+    }
+  },
+  "buttons": {
+    "label": "Button",
+    "light": "Light",
+    "dark": "Dark",
+    "buttonFill": "Button Fill",
+    "buttonFillExample": "Button Fill Example",
+    "buttonFillUsage": "Button Fill Usage",
+    "buttonFillDocs": "Usage Notes",
+    "buttonFillDanger": "Button Fill Danger",
+    "buttonFillDangerExample": "Button Fill Danger Example",
+    "buttonFillDangerUsage": "Button Fill Danger Usage",
+    "buttonFillDangerDocs": "Usage Notes",
+    "buttonOutlineStroke": "Button Outline Stroke",
+    "buttonOutlineStrokeExample": "Button Outline Stroke Example",
+    "buttonOutlineStrokeUsage": "Button Outline Stroke Usage",
+    "buttonOutlineStrokeDocs": "Usage Notes",
+    "buttonOutlineText": "Button Outline Text",
+    "buttonOutlineTextExample": "Button Outline Text Example",
+    "buttonOutlineTextUsage": "Button Outline Text Usage",
+    "buttonOutlineTextDocs": "Usage Notes",
+    "buttonOutlineDanger": "Button Outline Danger",
+    "buttonOutlineDangerExample": "Button Outline Danger Example",
+    "buttonOutlineDangerUsage": "Button Outline Danger Usage",
+    "buttonOutlineDangerDocs": "Usage Notes",
+    "size": {
+      "s": "S",
+      "m": "M",
+      "l": "L"
+    },
+    "states": {
+      "default": "Default",
+      "hover": "Hover",
+      "pressed": "Pressed",
+      "inactive": "Inactive"
+    },
+    "usage": {
+      "textOnly": "Text only",
+      "leftIcon": "Left icon",
+      "rightIcon": "Right icon",
+      "iconOnly": "Icon only"
+    },
+    "docs": {
+      "import": "Import",
+      "size": "Sizes (S/M/L)",
+      "icons": "Icons (left/right/custom)",
+      "iconOnly": "Icon only",
+      "theme": "Auto theme (Light/Dark)"
+    }
+  },
+  "dashboard": {
+    "title": "Document Management Dashboard"
+  },
+  "pages": {
+    "draft": { "title": "Draft" },
+    "published": { "title": "Published" },
+    "expired": { "title": "Expired" },
+    "template": { "title": "Template" },
+    "codeSequence": { "title": "Code Sequence" },
+    "archived": { "title": "Archived" },
+    "auditTrail": { "title": "Audit Trail" },
+    "user": { "title": "User" },
+    "role": { "title": "Role" },
+    "permission": { "title": "Permission" },
+    "rolePermission": { "title": "Role Permission" },
+    "userRole": { "title": "User Role" }
+  },
+  "common": {
+    "noApi": "No API calls yet. This is a placeholder.",
+    "untitled": "Untitled"
+  },
+  "drafts": {
+    "empty": "No drafts."
+  }
+}

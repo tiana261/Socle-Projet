@@ -1,0 +1,355 @@
+/* FilterModal.css - Exact styling matching the component design */
+
+.filter-modal-container {
+  background-color: rgba(255, 255, 255, 1);
+  max-width: 480px;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  font-family: Inter, -apple-system, Roboto, Helvetica, sans-serif;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header Styles */
+.filter-modal-header {
+  background-color: rgba(255, 255, 255, 1);
+  z-index: 10;
+  width: 100%;
+  font-size: 22px;
+  color: rgba(0, 0, 0, 1);
+  font-weight: 500;
+}
+
+.filter-modal-head {
+  background-color: rgba(255, 255, 255, 1);
+  border-color: rgba(0, 0, 0, 0.1);
+  border-bottom-width: 1px;
+  border-bottom-style: solid;
+  display: flex;
+  width: 100%;
+  align-items: center;
+  gap: 10px;
+  justify-content: center;
+  padding: 12px;
+}
+
+.filter-modal-title-section {
+  align-self: stretch;
+  display: flex;
+  min-width: 217px;
+  align-items: center;
+  gap: 16px;
+  justify-content: start;
+  flex: 1;
+  flex-shrink: 1;
+  flex-basis: 0%;
+  margin: auto 0;
+}
+
+.filter-modal-title {
+  align-self: stretch;
+  margin: auto 0;
+  font-size: 18px;
+  font-weight: 500;
+  color: rgba(0, 0, 0, 1);
+}
+
+.filter-modal-close-button {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 4px;
+  transition: background-color 0.2s ease;
+  margin-right: 16px;
+}
+
+.filter-modal-close-button:hover {
+  background-color: rgba(0, 0, 0, 0.05);
+}
+
+.filter-modal-close-icon {
+  aspect-ratio: 1;
+  object-fit: contain;
+  object-position: center;
+  width: 24px;
+  align-self: stretch;
+  flex-shrink: 0;
+  margin: auto 0;
+}
+
+/* Content Styles */
+.filter-modal-content {
+  flex: 1;
+  width: 100%;
+  font-size: 14px;
+  overflow-y: auto;
+  padding-top: 8px;
+}
+
+.filter-modal-form-detail {
+  width: 100%;
+}
+
+.filter-modal-form-category {
+  width: 100%;
+}
+
+.filter-modal-row {
+  width: 100%;
+  padding: 0 12px 8px;
+}
+
+.filter-modal-form-section {
+  display: flex;
+  width: 100%;
+  align-items: start;
+  gap: 16px;
+  justify-content: start;
+  margin-bottom: 8px;
+}
+
+.filter-modal-column {
+  min-width: 181px;
+  width: 91%;
+  padding: 4px 0;
+}
+
+/* Label Styles */
+.filter-modal-label {
+  display: flex;
+  width: 100%;
+  padding-bottom: 6px;
+  align-items: center;
+  gap: 8px;
+  color: rgba(0, 0, 0, 1);
+  font-weight: 600;
+  justify-content: start;
+}
+
+.filter-modal-label-text {
+  align-self: stretch;
+  margin: auto 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: rgba(0, 0, 0, 1);
+}
+
+/* Form Input Styles */
+.filter-modal-form-input {
+  border-radius: 4px;
+  display: flex;
+  width: 100%;
+  align-items: center;
+  gap: 10px;
+  color: #000000;
+  font-weight: 400;
+  justify-content: start;
+}
+
+.filter-modal-input-container {
+  border-radius: 4px;
+  align-self: stretch;
+  display: flex;
+  min-width: 181px;
+  min-height: 32px;
+  width: 100%;
+  padding-left: 10px;
+  align-items: center;
+  gap: 55px;
+  justify-content: space-between;
+  flex: 1;
+  flex-shrink: 1;
+  flex-basis: 0%;
+  margin: auto 0;
+  border: 2px solid rgba(164, 205, 234, 1);
+  cursor: pointer;
+  transition: border-color 0.2s ease;
+}
+
+.filter-modal-input-container:hover {
+  border-color: rgba(1, 142, 230, 1);
+}
+
+.filter-modal-placeholder {
+  align-self: stretch;
+  margin: auto 0;
+  font-size: 14px;
+  font-weight: 400;
+  color: #000000;
+}
+
+.filter-modal-search-icon {
+  width: 32px;
+  border-radius: 0px 4px 4px 0px;
+  align-self: stretch;
+  flex-shrink: 0;
+  margin: auto 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.filter-modal-search-icon-img {
+  aspect-ratio: 1;
+  object-fit: contain;
+  object-position: center;
+  width: 32px;
+  border-radius: 0px 4px 4px 0px;
+  align-self: stretch;
+  flex-shrink: 0;
+  margin: auto 0;
+}
+
+/* Footer Styles */
+.filter-modal-footer {
+  background-color: rgba(255, 255, 255, 1);
+  border-color: rgba(0, 0, 0, 0.1);
+  border-top-width: 1px;
+  border-top-style: solid;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+  justify-content: start;
+  padding: 12px;
+  margin-top: auto;
+}
+
+.filter-modal-actions {
+  align-self: stretch;
+  display: flex;
+  min-width: 181px;
+  width: 100%;
+  padding-left: 12px;
+  align-items: center;
+  gap: 12px;
+  justify-content: end;
+  flex: 1;
+  flex-shrink: 1;
+  flex-basis: 0%;
+  margin: auto 0;
+}
+
+/* Cancel Button */
+.filter-modal-cancel-button {
+  border-radius: 6px;
+  background-color: rgba(245, 245, 245, 1);
+  align-self: stretch;
+  display: flex;
+  min-height: 32px;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: rgba(1, 142, 230, 1);
+  font-weight: 400;
+  justify-content: start;
+  margin: auto 0;
+  padding: 0 12px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.filter-modal-cancel-button:hover {
+  background-color: rgba(235, 235, 235, 1);
+}
+
+.filter-modal-cancel-text {
+  align-self: stretch;
+  margin: auto 0;
+  font-size: 14px;
+  font-weight: 400;
+  color: rgba(1, 142, 230, 1);
+}
+
+/* Apply Button */
+.filter-modal-apply-button {
+  border-radius: 6px;
+  background-color: rgba(1, 142, 230, 1);
+  align-self: stretch;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: rgba(255, 255, 255, 1);
+  font-weight: 500;
+  justify-content: center;
+  margin: auto 0;
+  padding: 6px 12px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.filter-modal-apply-button:hover {
+  background-color: rgba(0, 120, 200, 1);
+}
+
+.filter-modal-apply-text {
+  align-self: stretch;
+  margin: auto 0;
+  font-size: 14px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 1);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .filter-modal-container {
+    max-width: 100%;
+  }
+
+  .filter-modal-title-section {
+    min-width: 181px;
+  }
+
+  .filter-modal-column {
+    min-width: 181px;
+  }
+
+  .filter-modal-input-container {
+    min-width: 181px;
+    gap: 36px;
+  }
+
+  .filter-modal-actions {
+    min-width: 181px;
+    padding-left: 8px;
+    gap: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .filter-modal-head {
+    padding: 12px;
+  }
+
+  .filter-modal-row {
+    padding: 0 12px 12px;
+  }
+
+  .filter-modal-footer {
+    padding: 12px;
+  }
+
+  .filter-modal-title {
+    font-size: 18px;
+  }
+
+  .filter-modal-cancel-text {
+    font-size: 14px;
+  }
+
+  .filter-modal-apply-text {
+    font-size: 16px;
+  }
+}

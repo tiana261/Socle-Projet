@@ -1,0 +1,111 @@
+version: '3.8'
+
+services:
+  backend:
+    build: 
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: edms_backend
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./backend:/home/app/web
+      - ./backend/uploads:/home/app/web/uploads
+      - ./data:/home/app/web/data
+    environment:
+      - DATABASE_URL=postgresql://${POSTGRES_USER:-postgres}:${POSTGRES_PASSWORD:-}@db:5432/${POSTGRES_DB:-edms}
+      - SECRET_KEY=${SECRET_KEY:-supersecretkey}
+      - ALGORITHM=${ALGORITHM:-HS256}
+      - ACCESS_TOKEN_EXPIRE_MINUTES=${ACCESS_TOKEN_EXPIRE_MINUTES:-30}
+      - BACKEND_CORS_ORIGINS=${BACKEND_CORS_ORIGINS:-["http://localhost:3000","http://localhost:8000"]}
+      - PGPASSWORD=${POSTGRES_PASSWORD}
+      - SHAREPOINT_SITE_URL=${SHAREPOINT_SITE_URL}
+      - SHAREPOINT_LIBRARY_NAME=${SHAREPOINT_LIBRARY_NAME}
+      - AZURE_TENANT_ID=${AZURE_TENANT_ID}
+      - AZURE_CLIENT_ID=${AZURE_CLIENT_ID}
+      - AZURE_CLIENT_SECRET=${AZURE_CLIENT_SECRET}
+      - SHAREPOINT_SITE_ID=${SHAREPOINT_SITE_ID}
+    depends_on:
+      - db
+    command: uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload
+    restart: unless-stopped
+    tty: true
+    networks:
+      - edms-network
+
+  frontend:
+    build: 
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: edms_frontend
+    ports:
+      - "3000:3000"
+    volumes:
+      - ./frontend:/app:delegated
+      - frontend_node_modules:/app/node_modules
+    depends_on:
+      - backend
+    environment:
+      - REACT_APP_API_URL=http://localhost:8000/api/v1
+      - NODE_ENV=development
+      - CHOKIDAR_USEPOLLING=true
+    restart: unless-stopped
+    tty: true
+    networks:
+      - edms-network
+
+  db:
+    image: postgres:13-alpine
+    container_name: edms_postgres
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./backend/app/db/init:/docker-entrypoint-initdb.d
+    environment:
+      - POSTGRES_USER=${POSTGRES_USER:-postgres}
+      - POSTGRES_PASSWORD=${POSTGRES_PASSWORD:-}
+      - POSTGRES_DB=${POSTGRES_DB:-edms}
+    ports:
+      - "5432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+    networks:
+      - edms-network
+
+  pgadmin:
+    image: dpage/pgadmin4:latest
+    container_name: edms_pgadmin
+    environment:
+      - PGADMIN_DEFAULT_EMAIL=${PGADMIN_DEFAULT_EMAIL:-admin@edms.com}
+      - PGADMIN_DEFAULT_PASSWORD=${PGADMIN_DEFAULT_PASSWORD:-admin}
+      - PGADMIN_CONFIG_SERVER_MODE=False
+      # Add server configuration for automatic connection to PostgreSQL
+      - PGADMIN_SERVER_JSON_FILE=/pgadmin4/servers.json
+    ports:
+      - "5050:80"
+    volumes:
+      - pgadmin_data:/var/lib/pgadmin
+      # Add servers.json configuration file
+      - ./pgadmin-servers.json:/pgadmin4/servers.json
+    depends_on:
+      - db
+    restart: unless-stopped
+    tty: true
+    networks:
+      - edms-network
+
+volumes:
+  postgres_data:
+    name: edms_postgres_data
+  pgadmin_data:
+    name: edms_pgadmin_data
+  frontend_node_modules:
+    name: edms_frontend_node_modules
+
+networks:
+  edms-network:
+    name: edms_network
+    driver: bridge

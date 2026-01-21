@@ -1,0 +1,104 @@
+{
+  "allComponents": {
+    "title": "Tous les composants",
+    "placeholder": "Aperçu du composant à venir...",
+    "sections": {
+      "colors": "Couleurs",
+      "gradients": "Dégradés",
+      "typography1": "Typographie 1",
+      "typography2": "Typographie 2",
+      "effectStyles": "Styles d'effets",
+      "buttons": "Boutons",
+      "labelsAndTags": "Étiquettes et tags",
+      "breadcrumbs": "Fil d'Ariane",
+      "paginationAndSteppers": "Pagination et étapes",
+      "sliders": "Curseurs",
+      "datePicker": "Sélecteur de date",
+      "progressIndicator": "Indicateur de progression",
+      "radioGroup": "Groupe radio",
+      "alerts": "Alertes",
+      "inputFields": "Champs de saisie",
+      "checkboxes": "Cases à cocher",
+      "toggles": "Interrupteurs",
+      "accordions": "Accordéons",
+      "tooltips": "Info-bulles",
+      "tabs": "Onglets",
+      "dropdowns": "Menus déroulants",
+      "freezeBlock": "Bloc gelé",
+      "standardTable": "Tableau standard"
+    }
+  },
+  "buttons": {
+    "label": "Bouton",
+    "light": "Clair",
+    "dark": "Sombre",
+    "buttonFill": "Bouton rempli",
+    "buttonFillExample": "Exemple de bouton rempli",
+    "buttonFillUsage": "Utilisation du bouton rempli",
+    "buttonFillDocs": "Notes d'utilisation",
+    "buttonFillDanger": "Bouton rempli Danger",
+    "buttonFillDangerExample": "Exemple de bouton rempli Danger",
+    "buttonFillDangerUsage": "Utilisation du bouton rempli Danger",
+    "buttonFillDangerDocs": "Notes d'utilisation",
+    "buttonOutlineStroke": "Bouton contour trait",
+    "buttonOutlineStrokeExample": "Exemple de bouton contour trait",
+    "buttonOutlineStrokeUsage": "Utilisation du bouton contour trait",
+    "buttonOutlineStrokeDocs": "Notes d'utilisation",
+    "buttonOutlineText": "Bouton contour texte",
+    "buttonOutlineTextExample": "Exemple de bouton contour texte",
+    "buttonOutlineTextUsage": "Utilisation du bouton contour texte",
+    "buttonOutlineTextDocs": "Notes d'utilisation",
+    "buttonOutlineDanger": "Bouton contour Danger",
+    "buttonOutlineDangerExample": "Exemple de bouton contour Danger",
+    "buttonOutlineDangerUsage": "Utilisation du bouton contour Danger",
+    "buttonOutlineDangerDocs": "Notes d'utilisation",
+    "size": {
+      "s": "P",
+      "m": "M",
+      "l": "G"
+    },
+    "states": {
+      "default": "Par défaut",
+      "hover": "Survol",
+      "pressed": "Pressé",
+      "inactive": "Inactif"
+    },
+    "usage": {
+      "textOnly": "Texte seulement",
+      "leftIcon": "Icône gauche",
+      "rightIcon": "Icône droite",
+      "iconOnly": "Icône seulement"
+    },
+    "docs": {
+      "import": "Importer",
+      "size": "Tailles (P/M/G)",
+      "icons": "Icônes (gauche/droite/personnalisé)",
+      "iconOnly": "Icône seulement",
+      "theme": "Thème auto (Clair/Sombre)"
+    }
+  },
+  "dashboard": {
+    "title": "Tableau de bord de gestion documentaire"
+  },
+  "pages": {
+    "draft": { "title": "Brouillon" },
+    "published": { "title": "Publié" },
+    "expired": { "title": "Expiré" },
+    "template": { "title": "Modèle" },
+    "codeSequence": { "title": "Séquence de code" },
+    "archived": { "title": "Archivé" },
+    "auditTrail": { "title": "Journal d'audit" },
+    "user": { "title": "Utilisateur" },
+    "role": { "title": "Rôle" },
+    "permission": { "title": "Permission" },
+    "rolePermission": { "title": "Permission de rôle" },
+    "userRole": { "title": "Rôle utilisateur" }
+  },
+  "common": {
+    "noApi": "Pas d'appels API pour le moment. Ceci est un substitut.",
+    "untitled": "Sans titre"
+  },
+  "drafts": {
+    "empty": "Aucun brouillon."
+  }
+}
